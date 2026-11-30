@@ -15,8 +15,6 @@
 - 🔭 Construindo o **BarbTech**, uma plataforma de agendamento para barbearias (web e mobile)
 - 🔐 Estudando **desenvolvimento seguro**: OWASP Top 10, modelagem de ameaças e análise de risco
 - 🎨 Front-End, UX/UI e testes de software na graduação
-- 📊 Interesse também em **dados e Business Intelligence**
-- 💼 Buscando oportunidades iniciais em **tecnologia** (desenvolvimento, dados e BI)
 
 ---
 
