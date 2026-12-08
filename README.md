@@ -66,8 +66,8 @@
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dedimm&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&locale=pt-br" height="170" alt="Estatísticas" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Dedimm&layout=compact&card_width=320&langs_count=5&theme=dracula&locale=pt-br" height="170" alt="Linguagens mais usadas" />
+  <img src="https://raw.githubusercontent.com/Dedimm/Dedimm/main/profile-summary-card-output/dracula/3-stats.svg" height="170" alt="Estatísticas" />
+  <img src="https://raw.githubusercontent.com/Dedimm/Dedimm/main/profile-summary-card-output/dracula/2-most-commit-language.svg" height="170" alt="Linguagens mais usadas" />
 </div>
 
 ---
